@@ -3,6 +3,10 @@ You drive a car around a top-down view of the city, and must find the final dest
 
 Start the match simultaneously with other players and compete for who gets to the final location first.
 
+# Play
+The game will be available on:
+https://jamstar.itch.io/roadside
+
 # Tasks
 * Map
   * Drawing (@ash)
