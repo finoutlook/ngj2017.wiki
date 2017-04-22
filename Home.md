@@ -5,21 +5,23 @@ Start the match simultaneously with other players and compete for who gets to th
 
 # Tasks
 * Map
-  * Drawing
-  * Logic and display of zones (3x3, 4x4?)
+  * Drawing (@ash)
+  * Logic and display of zones (1x1, 3x3, 4x4?) (@abc)
 * Player
-  * Car movement
-  * Camera movement
-  * Collision
+  * Car movement (@ts)
+  * Camera movement (@ts)
+  * Collision (@ts)
+  * (Timer)
 * Clues:
-  * GUI for displaying next clue
-  * Logic for finding the clues (ex. passing a red building)
-  * Track remaining items for the current clue
+  * GUI for displaying next clue (@eh)
+  * Logic for finding the clues (ex. passing a red building) (@eh)
+  * Track remaining items for the current clue (@eh)
   * Winning logic
 * Menus
-  * Start screen
-  * Win screen
-  * Play screen
+  * Start screen (@gf)
+  * Win screen (@gf)
+  * Lose screen (@gf)
+  * Play screen (@gf)
 * Sound
   * Sound effects
   * Music
