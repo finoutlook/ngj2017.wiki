@@ -13,9 +13,9 @@ Start the match simultaneously with other players and compete for who gets to th
   * Collision (@ts)
   * (Timer)
 * Clues:
-  * GUI for displaying next clue (@eh)
+  * GUI for displaying current clue (@kl)
   * Logic for finding the clues (ex. passing a red building) (@eh)
-  * Track remaining items for the current clue (@eh)
+  * Track remaining items for the current clue
   * Winning logic
 * Menus
   * Start screen (@gf)
