@@ -1,3 +1,5 @@
+![Roadside](https://img.itch.zone/aW1hZ2UvMTM2MzQ1LzYyNTQwMC5wbmc=/original/urgt3r.png)
+
 # About the Game:
 You drive a car around a top-down view of the city, and must find the final destination/hidden treasure. You start with 1 clue of where the destination is NOT (ex. NOT next to a red building), so you must find all the red buildings and mark them as NOT THERE. Once you marked all places, you get the next clue, and repeat until you find the final destination.
 
